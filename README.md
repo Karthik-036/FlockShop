@@ -46,8 +46,8 @@ Before running the app, ensure you have:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Vinay-Daripelly/FlockshopAi-Wishlist-.git
-cd FlockshopAi-Wishlist-
+git clone https://github.com/Karthik-036/FlockShop.git
+cd Flockshop
 ```
 
 ---
