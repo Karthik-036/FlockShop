@@ -5,11 +5,6 @@ FlockShop is a full-stack web application that allows users to create, manage, a
 
 ---
 
-## 🎥 Project Demo
-
-🔗 **[Click to watch the video demo](https://drive.google.com/file/d/1bzFEHjMuP4sZrqG0fzie4U8htuOsGqii/view?usp=sharing)**
-
----
 
 ## 🧰 Tech Stack
 
@@ -202,9 +197,8 @@ npm start
 
 ## 🙋‍♂️ Author
 
-**Vinay Daripelly**  
-📧 daripellyvinay@gmail.com  
-🔗 [GitHub Profile](https://github.com/Vinay-Daripelly)
+**Karthik kandala**  
+📧 kandalakarthik3@gmail.com  
 
 ---
 
