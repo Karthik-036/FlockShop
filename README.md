@@ -21,7 +21,7 @@ FlockShop is a full-stack web application that allows users to create, manage, a
 ## 📂 Folder Structure
 
 ```
-FlockshopAi-Wishlist-/
+Flockshop/
 ├── wishlist-frontend/    # React app (Firebase Auth, Bootstrap UI)
 ├── wishlist-backend/     # Spring Boot app (REST APIs, Firebase Firestore)
 └── .gitignore            # Ignores node_modules, .env, target, secrets
